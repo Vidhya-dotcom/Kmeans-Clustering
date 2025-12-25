@@ -3,7 +3,7 @@
 
 This project performs Exploratory Data Analysis (EDA), data transformation, and unsupervised clustering on a dataset containing country-level statistics. It also includes a Random Forest regression model to predict income based on socio-economic features.
 
-## App:
+## App:https://clustering-fctreyb7in6lkv4hha2v7x.streamlit.app/
 
 
 ## 📂 Features Covered
@@ -139,3 +139,4 @@ Power Transformation effectively reduced feature skewness.
 K-Means performed best among the three clustering algorithms (highest silhouette score).
 
 Random Forest regression produced a strong predictive performance for income.
+
